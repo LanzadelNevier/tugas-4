@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.menu {
+    margin-bottom: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: blue;
+    margin: 0 10px;
+}
+
+.wisata-list {
+    display: flex;
+    gap: 20px; /* jarak antar item */
+}
+
+.wisata-item {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    width: 200px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.wisata-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.wisata-item a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+.wisata-item a:hover {
+    color: darkblue;
+}
